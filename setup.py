@@ -20,7 +20,7 @@ setup(
         "Operating System :: OS Independent",
     ],
     install_requires=[            # I get to this in a second
-          'gdown==4.7.1',
+          'gdown==5.2.1',
           'pandas',
           'tqdm',
           'numpy',
